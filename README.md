@@ -1,7 +1,7 @@
 # Ocean Calendar
 
 Actividad Sección A — Calendario semanal  
-**Ailyn Medina** · Desarrollo de Aplicaciones Móviles
+**Ailyn Medina** · App Multiplataforma
 
 ---
 
@@ -48,6 +48,7 @@ lib/
 
 ---
 
+
 ## Funcionalidades de diseño
 
 - Grilla mensual con offset por día de semana
@@ -60,6 +61,6 @@ lib/
 
 ---
 
-## Repositorio
+## Link
 
-[github.com/ailyn-medina/ocean-calendar](https://github.com/ailyn-medina/ocean-calendar)
+[calendar-lynmad05](https://github.com/lynmad05/evaluacion)
